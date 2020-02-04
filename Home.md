@@ -13,6 +13,8 @@ Happy Coding!
 
 Problems solved so far :
 
+1. [Page 1 - Easiest Level](https://github.com/DeathNaughT-GitHub/Coding-Sheet/wiki/Level-:-Easiest-of-the-lot)
+
 *Thank you!*
 
 [Ayush](https://github.com/DeathNaughT-GitHub).

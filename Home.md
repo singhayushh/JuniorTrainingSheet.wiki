@@ -1,20 +1,19 @@
 # Coding-Sheet
-This repository contains my personal coding sheet problem solutions aimed at improving my problem solving skills.
 
-![](https://superfamilyprotector.com/blog/wp-content/uploads/2018/09/Programming-Languages.jpg)
+This repository contains my personal solutions to the coding sheet problems set by none other than [Mostafa Saad Ibrahim](https://sites.google.com/site/mostafasibrahim/). 
 
-The Sheet - [Mostafa Saad Ibrahim's Sheets](https://docs.google.com/spreadsheets/d/1SYsihU8c29GM8dsyZdniAbrLKSHLHYUZrguvOok3B1s/edit?usp=sharing)
+The Sheet - [Mostafa Saad Ibrahim's Sheets](https://docs.google.com/spreadsheets/d/1iJZWP2nS_OB3kCTjq8L6TrJJ4o-5lhxDOyTaocSYc-k/edit?usp=sharing) <br />Remember to make a copy of this sheet before using.
+
+It's and awesome sheet containing some 950 - 1000 problems from various sites like CodeForces, CodeChef, UVA, TopCoder etc etc.
+It will never let you remain idle ;)
+
+Happy Coding!
+
+![Languages used - Java, C & C++](https://superfamilyprotector.com/blog/wp-content/uploads/2018/09/Programming-Languages.jpg)
 
 Problems solved so far :
 
-- [Vanya and Fence](http://codeforces.com/contest/677/problem/A) - CodeForces
-- [Anton and Danik](http://codeforces.com/contest/734/problem/A) - CodeForces
-- [Bear and Big Brother](http://codeforces.com/contest/791/problem/A) - CodeForces
-- [Team](http://codeforces.com/contest/231/problem/A) - CodeForces
-- [Beautiful Matrix](http://codeforces.com/contest/231/problem/A) - CodeForces
-- [Gravity Flip](http://codeforces.com/contest/405/problem/A) - CodeForces
-- [Magnets](http://codeforces.com/contest/344/problem/A) - CodeForces
-- [Sereja and Dima](http://codeforces.com/contest/381/problem/A) - CodeForces
-- [Carrot Cakes](http://codeforces.com/contest/799/problem/A) - CodeForces
-- [Team Olympiad](http://codeforces.com/contest/490/problem/A) - CodeForces
-- [New Password](http://codeforces.com/contest/770/problem/A) - CodeForces
+*Thank you!*
+
+[Ayush](https://github.com/DeathNaughT-GitHub).
+
